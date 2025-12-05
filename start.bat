@@ -1,0 +1,9 @@
+@echo off
+echo Starting System Analyzer Dashboard...
+echo.
+echo Starting Python API Server...
+start "Python API" cmd /k "cd ..\Analyser && python api_server.py"
+timeout /t 3 /nobreak > nul
+echo.
+echo Starting Electron App...
+npm run dev
